@@ -15,7 +15,7 @@ logical reasoning and data literacy.
 | Category | Score |
 |---|---|
 | Python | 4/4 |
-| Logical Reasoning | 3/3 |
+| Logic Operators | 3/3 |
 | Data Literacy | 2/3 |
 | Total | 9/10 |
 | Percentage | 90% |
@@ -25,12 +25,12 @@ logical reasoning and data literacy.
 - Data types
 - Conditional statements
 - For loops
-- Number sequences
+- Boolean functions
 - Mean calculation
 
 ### 5. Learning Outcomes
 - Understood Python fundamentals.
-- Practised logical reasoning.
+- Practised logic operators.
 - Learned basic data visualization.
 - Identified CSV as an area to improve.
 
