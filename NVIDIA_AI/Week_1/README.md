@@ -4,7 +4,7 @@
 
 ### 1. Objective
 To assess baseline knowledge in Python,
-logical reasoning and data literacy.
+logic operators and data literacy.
 
 ### 2. Mandatory Task
 - Create a GitHub repository.
